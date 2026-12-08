@@ -1,0 +1,1 @@
+import"./fonts-Bghmoltx.js";/* empty css              */
